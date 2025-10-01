@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard Beheerder{% endblock %}
+{% block styles %}
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../static/css/dashboard.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/modal.css') }}">
+{% endblock %}
+
+{% block nav_links %}
+<a href="/admin">Verzoeken</a>
+<a href="/admin/beheer">Beheerders</a>
+<a href="/admin/organisatie">Organisatie</a>
+<a href="/admin/log">Logsysteem</a>
+<a href="/logout">Uitloggen</a>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+            <h1>Dashboard</h1>
+    </div>
+
+    <div class="row row2">
+        <div class="column">
+            <div class="section-title">
+                <h2>Registraties <i class="fas fa-chevron-down fa-xs"></i></h2>
+            </div>
+            <section class="data">
+                <table role="table" id="registrationTable">
+                    <thead role="rowgroup">
+                        <tr role="row">
+                            <th scope="col">Naam</th>
+                            <th scope="col">Acties</th>
+                        </tr>
+                    </thead>
+                    <tbody role="rowgroup">
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <div class="column">
+            <div class="section-title">
+                <h2>Onderzoeken <i class="fas fa-chevron-down fa-xs"></i></h2>
+            </div>
+            <section class="data">
+                <table id="researchesTable">
+                    <thead>
+                        <tr>
+                            <th scope="col">Titel</th>
+                            <th scope="col">Acties</th>
+                        </tr>
+                    </thead>
+                    <tbody role="rowgroup">
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <div class="column">
+            <div class="section-title">
+                <h2>Inschrijvingen <i class="fas fa-chevron-down fa-xs"></i></h2>
+            </div>
+            <section class="data">
+                <table id="enlistmentTable">
+                    <thead>
+                        <tr>
+                            <th scope="col">Naam</th>
+                            <th scope="col">Onderzoek</th>
+                            <th scope="col">Acties</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="../static/js/dashboard-beheer.js"></script>
+{% endblock %}

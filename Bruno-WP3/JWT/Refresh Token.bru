@@ -1,0 +1,21 @@
+meta {
+  name: Refresh Token
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://127.0.0.1:5000/auth/refresh
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: 
+}
+
+docs {
+  When access token is expired, 
+  pass refresh token into Auth.
+  Returns new access token.
+}

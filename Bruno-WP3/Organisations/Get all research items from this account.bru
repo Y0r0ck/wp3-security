@@ -1,0 +1,21 @@
+meta {
+  name: Get all research items from this account
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://127.0.0.1:5000/onderzoeken
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: 
+}
+
+docs {
+  Pass access token into Auth.
+  
+  Returns all research items linked to this organisation.
+}

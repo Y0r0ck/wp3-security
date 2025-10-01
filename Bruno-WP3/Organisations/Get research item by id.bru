@@ -1,0 +1,21 @@
+meta {
+  name: Get research item by id
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://127.0.0.1:5000/onderzoeken/2
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: 
+}
+
+docs {
+  Last number in url is the research id
+  
+  Returns reserach item with that id
+}
